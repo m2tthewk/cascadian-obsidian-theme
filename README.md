@@ -1,10 +1,10 @@
-# Catalyst
+# Cascadian
 
 An Obsidian theme inspired by the interface of **Mirror's Edge Catalyst**: concrete greys, slate panels, and the solid red chips of the in-game menus.
 
-> Catalyst is a fan-made theme. It is not affiliated with, endorsed by, or connected to Electronic Arts or DICE. *Mirror's Edge* is a trademark of Electronic Arts Inc.
+> Cascadian is a fan-made theme. It is not affiliated with, endorsed by, or connected to Electronic Arts or DICE. *Mirror's Edge* is a trademark of Electronic Arts Inc.
 
-![Catalyst in light mode](screenshots/light.png)
+![Cascadian in light mode](screenshots/light.png)
 
 ## Features
 
@@ -25,7 +25,7 @@ An Obsidian theme inspired by the interface of **Mirror's Edge Catalyst**: concr
 
 ## Options
 
-Install the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin, then open **Settings › Style Settings › Catalyst** to change:
+Install the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin, then open **Settings › Style Settings › Cascadian** to change:
 
 - Accent red and slate colours (light and dark separately)
 - Corner rounding
@@ -48,13 +48,13 @@ Install the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings
 
 ## Installation
 
-**From Obsidian:** Settings › Appearance › Themes › Manage, search for **Catalyst**, then **Install and use**.
+**From Obsidian:** Settings › Appearance › Themes › Manage, search for **Cascadian**, then **Install and use**.
 
 **Manually:**
 
 1. Download `manifest.json` and `theme.css` from the latest release.
-2. Put both in `<your vault>/.obsidian/themes/Catalyst/`. The folder name must be exactly `Catalyst`.
-3. Restart Obsidian, then pick **Catalyst** under Settings › Appearance › Themes.
+2. Put both in `<your vault>/.obsidian/themes/Cascadian/`. The folder name must be exactly `Cascadian`.
+3. Restart Obsidian, then pick **Cascadian** under Settings › Appearance › Themes.
 
 ## Licence
 
