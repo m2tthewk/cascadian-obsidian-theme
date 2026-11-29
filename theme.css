@@ -652,7 +652,7 @@ body {
 .markdown-rendered ul > li::marker { color: var(--cat-red); }
 
 /* ---------- Highlights & selection: solid, like the game ---------- */
-.markdown-rendered mark,
+mark:not([style]):not([class]),
 .cm-highlight,
 .search-result-file-matched-text,
 .cm-searchMatch {
@@ -1720,19 +1720,26 @@ body.catalyst-small-headings-bold { --cat-small-heading-weight: 700; }
   --color-cyan-rgb: 30, 200, 255;    --color-cyan: #1EC8FF;
 }
 
-/* Extra coloured highlights (via Highlightr-style plugins or <mark class="…">):
-   solid fills with white text, never pastel */
-.markdown-rendered mark.red,    .cm-highlight.red    { background: var(--color-red) !important; }
-.markdown-rendered mark.orange, .cm-highlight.orange { background: var(--color-orange) !important; }
-.markdown-rendered mark.yellow, .cm-highlight.yellow { background: var(--color-yellow) !important; color: #1E252C !important; }
-.markdown-rendered mark.green,  .cm-highlight.green  { background: var(--color-green) !important; color: #11151A !important; }
-.markdown-rendered mark.cyan,   .cm-highlight.cyan   { background: var(--color-cyan) !important; }
-.theme-dark .markdown-rendered mark.cyan, .theme-dark .markdown-rendered mark.blue,
-.theme-dark .cm-highlight.cyan, .theme-dark .cm-highlight.blue { color: #11151A !important; }
-.markdown-rendered mark.blue,   .cm-highlight.blue   { background: var(--color-blue) !important; }
-.markdown-rendered mark.purple, .cm-highlight.purple { background: var(--color-purple) !important; }
-.markdown-rendered mark.pink,   .cm-highlight.pink   { background: var(--color-pink) !important; }
-.markdown-rendered mark.slate,  .cm-highlight.slate  { background: var(--cat-slate) !important; }
+/* ---------- Coloured highlights ----------
+   Plain ==highlights== are red. Coloured ones keep their colour, as solid
+   game-palette equivalents with readable text instead of pastels.
+   Covers <mark class="…"> and the Highlightr plugin's default colours. */
+mark[style], mark[class] { padding: 0 3px; border-radius: 0; }
+
+mark.red,    mark[style*="FF5582"], mark[style*="ff5582"] { background: var(--color-red) !important; color: #FFFFFF !important; }
+mark.orange, mark[style*="FFB86C"], mark[style*="ffb86c"] { background: var(--color-orange) !important; color: #FFFFFF !important; }
+mark.yellow, mark[style*="FFF3A3"], mark[style*="fff3a3"] { background: var(--color-yellow) !important; color: #11151A !important; }
+mark.green,  mark[style*="BBFABB"], mark[style*="bbfabb"] { background: var(--color-green) !important;  color: #11151A !important; }
+mark.cyan,   mark[style*="ABF7F7"], mark[style*="abf7f7"] { background: var(--color-cyan) !important;   color: #FFFFFF !important; }
+mark.blue,   mark[style*="ADCCFF"], mark[style*="adccff"] { background: var(--color-blue) !important;   color: #FFFFFF !important; }
+mark.purple, mark[style*="D2B3FF"], mark[style*="d2b3ff"] { background: var(--color-purple) !important; color: #FFFFFF !important; }
+mark.pink,   mark[style*="FFB8EB"], mark[style*="ffb8eb"] { background: var(--color-pink) !important;   color: #FFFFFF !important; }
+mark.grey, mark.gray, mark.slate, mark[style*="CACFD9"], mark[style*="cacfd9"] { background: var(--cat-slate) !important; color: #FFFFFF !important; }
+/* dark mode: cyan/blue are bright, so they take dark text */
+.theme-dark mark.cyan, .theme-dark mark.blue,
+.theme-dark mark[style*="ABF7F7"], .theme-dark mark[style*="abf7f7"],
+.theme-dark mark[style*="ADCCFF"], .theme-dark mark[style*="adccff"] { color: #11151A !important; }
+
 /* ---------- Settings: rows as outlined panels, like the game's options menu ---------- */
 .vertical-tab-content .setting-item:not(.setting-item-heading):not(.mod-toggle-group) {
   border: 1.5px solid var(--background-modifier-border);
