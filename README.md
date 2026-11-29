@@ -42,8 +42,7 @@ Install the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings
 | Use | Font | Notes |
 |---|---|---|
 | Headings | MicroExtendFLF (Casady & Greene) | embedded |
-| Heading fallback | Michroma (Vernon Adams) | SIL Open Font License 1.1 |
-| Interface and body | Lato (Łukasz Dziedzic) | SIL Open Font License 1.1 |
+| Interface and body | Lato (Łukasz Dziedzic) | embedded, SIL Open Font License 1.1 |
 | H1 and note titles | Microgramma D Extended Bold (URW) | embedded |
 
 ## Installation
@@ -58,4 +57,4 @@ Install the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings
 
 ## Licence
 
-The theme's CSS is released under the MIT licence (see `LICENSE`). Embedded fonts keep their own licences, listed in `LICENSE`.
+The theme's CSS is released under the MIT licence (see `LICENSE`). The embedded fonts keep their own terms, listed in `FONT-LICENSES.md`.
