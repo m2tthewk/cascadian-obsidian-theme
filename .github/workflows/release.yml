@@ -1,35 +1,11 @@
-name: Release
-
-# Publishes a GitHub release whenever the version in manifest.json changes.
-# The release is tagged with that version and carries theme.css + manifest.json,
-# which is what Obsidian installs from. Does nothing if that release exists.
-
-on:
-  push:
-    branches: [main]
-    paths: [manifest.json]
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  release:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-
-      - name: Read version
-        id: v
-        run: echo "version=$(jq -r .version manifest.json)" >> "$GITHUB_OUTPUT"
-
-      - name: Publish release if it doesn't exist yet
+      - name: Publish release, or attach files to an existing one
         env:
           GH_TOKEN: ${{ github.token }}
           VERSION: ${{ steps.v.outputs.version }}
         run: |
           if gh release view "$VERSION" >/dev/null 2>&1; then
-            echo "Release $VERSION already exists, nothing to do."
+            echo "Release $VERSION exists, making sure the install files are attached."
+            gh release upload "$VERSION" theme.css manifest.json --clobber
             exit 0
           fi
           if [ -f release-notes.md ]; then NOTES=(--notes-file release-notes.md); else NOTES=(--notes "Cascadian $VERSION"); fi
