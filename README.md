@@ -39,12 +39,12 @@ Install the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings
 
 ## Fonts
 
-| Use | Font | Licence |
+| Use | Font | Notes |
 |---|---|---|
 | Headings | MicroExtendFLF (Casady & Greene) | embedded |
 | Heading fallback | Michroma (Vernon Adams) | SIL Open Font License 1.1 |
 | Interface and body | Lato (Łukasz Dziedzic) | SIL Open Font License 1.1 |
-| H1 and note titles | Microgramma D Extended Bold | **not included.** Used if you have it installed; otherwise headings use MicroExtendFLF |
+| H1 and note titles | Microgramma D Extended Bold (URW) | embedded |
 
 ## Installation
 

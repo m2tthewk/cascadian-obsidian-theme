@@ -27,6 +27,10 @@ theme.css are not covered by it and keep their own licences, below.
 EMBEDDED FONTS
 ================================================================================
 
+Microgramma D Extended Bold
+  URW Software, Copyright 1994 by URW. Included unmodified apart from format
+  conversion (OTF to WOFF2).
+
 MicroExtendFLF (Regular, Bold, Italic, Bold Italic)
   Casady & Greene. Distributed as freeware. Included here unmodified apart from
   format conversion (TTF to WOFF2) and merged overlapping outlines.
